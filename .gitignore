@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PlanIT local runtime database and user exports
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+
